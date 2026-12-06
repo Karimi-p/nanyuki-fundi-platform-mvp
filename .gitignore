@@ -46,7 +46,6 @@ next-env.d.ts
 /screenshots/
 
 # local folders
-mnt/
 
 # allow the example env file
 !.env.example
