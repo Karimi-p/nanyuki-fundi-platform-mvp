@@ -1,5 +1,5 @@
 /**
- * Everything Peter edits lives in this one file:
+ * Everything Karimi edits lives in this one file:
  * business details, the price guide, the areas list and opening hours.
  *
  * Prices: set `fromKes` to a number (e.g. 1500) to show "from KES 1,500".
